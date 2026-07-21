@@ -2,7 +2,6 @@
 Resources
 
 
-Since you're targeting **AI, Embedded Systems, Robotics, and top software/AI companies**, LeetCode is an excellent way to improve your problem-solving skills. Here's a step-by-step list of the best resources.
 
 ## 1. LeetCode (Primary Platform)
 
@@ -147,4 +146,3 @@ Excellent collection of classic algorithm problems.
 | Job-ready                    |      300 |
 | Strong interview preparation |     500+ |
 
-For software engineering roles at top companies, consistently solving **300–500 well-understood problems** is generally more valuable than rushing through a larger number without understanding the underlying patterns.
